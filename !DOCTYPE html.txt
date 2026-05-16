@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>作品</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { background: #000; display: flex; justify-content: center; align-items: center; min-height: 100vh; }
+  img { max-width: 100%; max-height: 100vh; object-fit: contain; cursor: zoom-in; }
+  img:fullscreen { cursor: zoom-out; object-fit: contain; }
+</style>
+</head>
+<body>
+  <img src="1.jpg" alt="作品信息" onclick="this.requestFullscreen()" />
+</body>
+</html>
